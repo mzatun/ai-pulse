@@ -45740,7 +45740,7 @@
     "heat": 0.55
   },
   "https://www.producthunt.com/products/switch-11": {
-    "_title": "Switch",
+    "_title": "Switch AI",
     "aiSummary": "Discussion | Link",
     "topics": [
       "opc",
@@ -53990,8 +53990,8 @@
     "heat": 0.55
   },
   "https://qxotic.ai/": {
-    "_title": "Show HN: Jinfer – AI inference engine for the JVM. AI in a jar",
-    "aiSummary": "Hi HN, Some would call AI on the JVM quixotic. And so, Quixotic AI was born. jin",
+    "_title": "AI on the JVM? Quixotic",
+    "aiSummary": "Article URL: https://qxotic.ai/ Comments URL: https://news.ycombinator.com/item?",
     "topics": [
       "ai-agent",
       "fde"
@@ -78590,7 +78590,7 @@
     "heat": 0.55
   },
   "https://www.producthunt.com/products/kindle-2026": {
-    "_title": "Kindle 2026",
+    "_title": "Kindle Author Notes",
     "aiSummary": "Discussion | Link",
     "topics": [
       "opc",
@@ -87580,7 +87580,7 @@
     "heat": 0.55
   },
   "https://www.producthunt.com/products/mistral-7b": {
-    "_title": "Mistral Clipstral",
+    "_title": "Mistral Crashtral",
     "aiSummary": "Discussion | Link",
     "topics": [
       "opc",
@@ -111760,8 +111760,8 @@
     "heat": 0.55
   },
   "https://news.google.com/rss/articles/CBMiS0FVX3lxTE40UGFHZzZ1YnJIRGRId2xueGRJc0RjYjVBeXZ5djRwdXBlMTZjOGFJaUF4SVA0S2F0MXFFNXYtTkZFVnN3NXUwOXpVaw?oc=5": {
-    "_title": "被美方列入制裁名单，奇绩创坛卷入谷歌技术窃密案 - 品牌方舟",
-    "aiSummary": "被美方列入制裁名单，奇绩创坛卷入谷歌技术窃密案 品牌方舟",
+    "_title": "被美方列入制裁名单，奇绩创坛卷入谷歌技术窃密案 - 品牌方舟BrandArk",
+    "aiSummary": "被美方列入制裁名单，奇绩创坛卷入谷歌技术窃密案 品牌方舟BrandArk",
     "topics": [
       "venture",
       "people"
@@ -121660,7 +121660,7 @@
     "heat": 0.55
   },
   "https://www.producthunt.com/products/canva": {
-    "_title": "Canva MCP",
+    "_title": "Cora by Canva",
     "aiSummary": "Discussion | Link",
     "topics": [
       "opc",
@@ -180270,7 +180270,7 @@
     "heat": 0.55
   },
   "https://www.producthunt.com/products/viktor": {
-    "_title": "Viktor Code",
+    "_title": "Viktor Jobs",
     "aiSummary": "Discussion | Link",
     "topics": [
       "opc",
@@ -207722,6 +207722,2536 @@
   "https://arxiv.org/abs/2612.08369": {
     "_title": "Gate Presence Is Not a Safety Invariant: Semantic Floors for Self-Editing Agent Harnesses",
     "aiSummary": "arXiv:2612.08369v1 Announce Type: new Abstract: Optimization in agent systems no",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12108": {
+    "_title": "A Write-Path Reconciliation Leak in Shared Agent Memory",
+    "aiSummary": "arXiv:2612.12108v1 Announce Type: new Abstract: Modern agent frameworks let the ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12118": {
+    "_title": "The MIT AI Systems Dataset: Environmental, Compute, and Workload Traces",
+    "aiSummary": "arXiv:2612.12118v1 Announce Type: new Abstract: Improving AI systems efficiency ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12159": {
+    "_title": "Decision Models Are Fast but Lenient Judges",
+    "aiSummary": "arXiv:2612.12159v1 Announce Type: new Abstract: Decision models combine fast pre",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12163": {
+    "_title": "When to Look Again: Learning Observation Boundaries for Efficient Computer-Use Agents",
+    "aiSummary": "arXiv:2612.12163v1 Announce Type: new Abstract: Computer-use agents (CUAs) often",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12169": {
+    "_title": "Content Clipping: Stabilizing Language-Model Training at the Data Source",
+    "aiSummary": "arXiv:2612.12169v1 Announce Type: new Abstract: We propose content clipping, an ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12170": {
+    "_title": "BLADE: Block-Level Adaptive Mask Discovery with Error Compensation",
+    "aiSummary": "arXiv:2612.12170v1 Announce Type: new Abstract: N:M sparsity is the pattern hard",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12179": {
+    "_title": "This Person Does Not Exist: Synthetic-Subject Augmentation for Cross-Subject EEG Decoding",
+    "aiSummary": "arXiv:2612.12179v1 Announce Type: new Abstract: Models trained for EEG-to-image ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12233": {
+    "_title": "Stress-Testing Plato's Key Across Training Corpora",
+    "aiSummary": "arXiv:2612.12233v1 Announce Type: new Abstract: The Plato's Key finding supports",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12297": {
+    "_title": "Behavior-Informed Student Modeling in Programming Practice",
+    "aiSummary": "arXiv:2612.12297v1 Announce Type: new Abstract: Knowledge tracing typically mode",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12306": {
+    "_title": "Seeing the Conflict, Choosing Wrong: Diagnosing Explicit Reasoning Under Multimodal Knowledge Conflict",
+    "aiSummary": "arXiv:2612.12306v1 Announce Type: new Abstract: Explicit reasoning improves perf",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12308": {
+    "_title": "Benchmarks as Measurement Instruments: Quantifying Signal and Noise for More Efficient AI Evaluations Under Distribution Shift",
+    "aiSummary": "arXiv:2612.12308v1 Announce Type: new Abstract: AI evaluations increasingly info",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12320": {
+    "_title": "EconSecBench: Benchmarking the Economic Security of LLM Agents",
+    "aiSummary": "arXiv:2612.12320v1 Announce Type: new Abstract: Agents entrusted with managing b",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12330": {
+    "_title": "A Seed Agent That Improves Its Own State: Guidance and Invention Across Seven Areas, with a Ten-Seed Replication and Preregistered Ablations",
+    "aiSummary": "arXiv:2612.12330v1 Announce Type: new Abstract: This paper studies a narrow form",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12333": {
+    "_title": "When \"Agreed\" Is Not Agreement: Semantic Option Value in LLM-Agent Negotiation",
+    "aiSummary": "arXiv:2612.12333v1 Announce Type: new Abstract: An accepted clause can leave sev",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12334": {
+    "_title": "Demand-Aware Visual-Token Transmission for Multi-User Wireless-Edge VLM Inference",
+    "aiSummary": "arXiv:2612.12334v1 Announce Type: new Abstract: Wireless-edge vision-language mo",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12357": {
+    "_title": "One Agent, Many Teams: Learning Pok\\'emon VGC Doubles from Human Replays",
+    "aiSummary": "arXiv:2612.12357v1 Announce Type: new Abstract: Competitive Pok\\'emon VGC (doubl",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12362": {
+    "_title": "Adaptive Traffic Signal Control at the Pingit Intersection: A Comparative Study of Deep Q-Network and Deep Deterministic Policy Gradient Methods",
+    "aiSummary": "arXiv:2612.12362v1 Announce Type: new Abstract: Urban traffic congestion is a co",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12367": {
+    "_title": "MaxSail: Navigating the Sea of Web Information with Agentic Search",
+    "aiSummary": "arXiv:2612.12367v1 Announce Type: new Abstract: We present MaxSail, an agentic s",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12373": {
+    "_title": "Uncertainty Quantification is a Means, Not an End: Evaluating and Enhancing Intervention Utility in Large Language Models",
+    "aiSummary": "arXiv:2612.12373v1 Announce Type: new Abstract: Current research on uncertainty ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12374": {
+    "_title": "GeoCodeBench: A Real-World Benchmark for Geospatial Code Generation",
+    "aiSummary": "arXiv:2612.12374v1 Announce Type: new Abstract: Large language models (LLMs) hav",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12383": {
+    "_title": "Forth-and-Back: Experiential Learning for Self-Evolving Agents through Back-Propagated Failure Attribution",
+    "aiSummary": "arXiv:2612.12383v1 Announce Type: new Abstract: Self-evolving large language mod",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12390": {
+    "_title": "Efficient 3D Human Mesh Recovery via Shortcut Score-Guided Diffusion",
+    "aiSummary": "arXiv:2612.12390v1 Announce Type: new Abstract: Diffusion-based refinement impro",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12392": {
+    "_title": "Measuring What Matters: Introducing LLM-as-a-Judge Metrics for Ambient Medical AI Scribe",
+    "aiSummary": "arXiv:2612.12392v1 Announce Type: new Abstract: Consumer agentic health advocacy",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12408": {
+    "_title": "IB-Mixer: Information Bottleneck Guided Model Composition for Text-Driven Human Interaction Motion Generation",
+    "aiSummary": "arXiv:2612.12408v1 Announce Type: new Abstract: A two-person motion prompt can d",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12440": {
+    "_title": "Unified Neural Population Tokenization for Generalizable Decoding Across Recording Conditions",
+    "aiSummary": "arXiv:2612.12440v1 Announce Type: new Abstract: Intracortical brain-computer int",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12443": {
+    "_title": "ProbTraj: Benchmarking and Post-Training for Probabilistic Forecasting",
+    "aiSummary": "arXiv:2612.12443v1 Announce Type: new Abstract: We present ProbTraj for benchmar",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12444": {
+    "_title": "From Prompt Engineering to Context Engineering: A Practical Guide for Contemporary AI Tools",
+    "aiSummary": "arXiv:2612.12444v1 Announce Type: new Abstract: Since the public release of Chat",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12455": {
+    "_title": "Flexible Neurosymbolic Inference via Multiple Bayesian Network Factorizations",
+    "aiSummary": "arXiv:2612.12455v1 Announce Type: new Abstract: Neurosymbolic AI combines neural",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE9lbFhpNzFpRFFkYkVXcy0zbjlZX3BGTnZ1N2tncUs5bDduVjlIMmFjbFJoNG53ZmlFQ0dTY0Ffd0JzOGpaOGV6QktUV3pRa0JHOGpGRHM0Q3BUTGNOSDhqZnRueUFvcUJyQkpYTUx1U2FCTjl0cDBSVHA4ZHBIUQ?oc=5": {
+    "_title": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptography - The Hacker News",
+    "aiSummary": "Anthropic Bans Use of Claude AI to Develop New Attacks on Widely Used Cryptograp",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlhyWXFHTndCR1Q1bUluM3c3b0FZa0ZFOVBBa1d5TjdkR0FoTzY2bHhXVFhENjhpX3ZnN0NaYThIWlp6OTZKN3oxQkxhUWw2Wlp1ODJweDM2R1ZNajZ3aFc5XzJLVmVSWlZCZ0doT1BrWWQzZGtaR0Y5ZEZqUElkZXhkTXN1U2pqMjd2SGJQMlJjMEFmeDBCM2pGZmx4ekZrcTZTd0Nic0FLM0tDUld3aFZrSQ?oc=5": {
+    "_title": "Anthropic’s Claude can no longer be used to break widely used encryption - CoinDesk",
+    "aiSummary": "Anthropic’s Claude can no longer be used to break widely used encryption CoinDes",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMingFBVV95cUxNejA0MVAxblBEd2FTYi1fMG1TVnlMMjU5b1plZVlHQ29MeVZrdnNsT3VXVnR3a2ZPcUJpSDVGUWpxQ3BTV0xmb0xmbjg1eU5neHlmRDFPV2JRWGxzVXN0NHFSUkN2ejR3cENaR3VrUGV3OHVOWENnRUdMdE1WUEZDekxPeDE2dUh0WWpURE54TXBFQjhMQUdNNF9XLVJUQQ?oc=5": {
+    "_title": "Watch Anthropic Bans Claude Use For Cryptography - Bloomberg.com",
+    "aiSummary": "Watch Anthropic Bans Claude Use For Cryptography Bloomberg.com",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeTEwa3lkUzBWcGNJaXRiNmJERzJuU0FWZkNMQTIwZnFYaTBMVEIyeW9GeGhXMWxlM1FuaTF0bThDVE5vSnhBU1lxeVVVN1dsUHNTWWVwY2dpZjM2aEprLTFkQ0JhRnF4RGN2NDdYNVd1d1g3cGU5eUxvaTRNNG1DU0lJeGM4bTg?oc=5": {
+    "_title": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models - WSJ",
+    "aiSummary": "OpenAI and Anthropic Are Threatened by a Mass Shift to Cheap Chinese Models WSJ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMilgFBVV95cUxNdEdySERGV2lPOTRZU0xheC0tTUFaMlllYUhRNFN3bWdkdUdtVE12aFJDTlRuTDh6RkdidVRtcHVabXF2amY2NHd5UWJnUDY4LXVpWlR0QUplN1VtS3hBeUJFS25xY096LVlIOUhaOHNCaDFnUGhyWV9QOUtrZUZRc09CRVBnRmM2LWRKaXhIb1FUc3RBNEE?oc=5": {
+    "_title": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests. - Yahoo Finance",
+    "aiSummary": "Should You Buy Anthropic Stock Before Dec. 14? Here's What History Suggests. Yah",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQejRUbFhmTGZfWWRhWDJkM25vTjY2V2Utd1BGRm9VNV82T2lTVl9TNmduMy13ajhfdmVfMU15OFlyT3liRmN5c2I3cGVxOGhoeVdjM0pJYzhpaTZWWDlPZ3YzTjl6WnRrVVZWZHNJeDZfbjNUX0NINFhUX2tBT2JkTm9xODlWN2x5emJrUXZVRkwyUjF1b2Y3OHczaWk?oc=5": {
+    "_title": "Anthropic Just Banned Claude From Being Too Good at Math - Inc.com",
+    "aiSummary": "Anthropic Just Banned Claude From Being Too Good at Math Inc.com",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTWEyaS1FMkJMYXYxUmduTXBJX1ZfS1V4Y2pIZmJ1bzQzN0ZpM2NIQWpsb0cyMi1sSmdRTmlhaTk0Mi1UVWt5ZmJKUzhPQUhDV1E5QnJld1pBdkNLZDlVbDRIakNuN1RfcVVsQU4wME45QjFQNGU4Zl8ydWl6bzBTeTZiajlRaktqcWwtNjlENTI4cFlpNGNBYmpQOVkyYjF2ZGsyLTc1YnhhS193STBaZ3FVRXNRdHVLbEFKZHFn?oc=5": {
+    "_title": "Anthropic forbids Claude from being used to conjure hostile math - The Register",
+    "aiSummary": "Anthropic forbids Claude from being used to conjure hostile math The Register",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNR1RmSnFjTHNlWGEtNy1NSXZnLVNlbFVRdWVtczYyZkdMSjFUTkpsQUpBalBzRV9Mc1l2MnVoazN1WVl5S0FjcTc0QkY4NTBPZ2dHZDV5TU00UjhUWDFZc3NST2JKaEFRUUFPMnZVRnJETlNiSGJJZGQ3SGFVTFJMSnNvOWRxMnRUSFpKMksyVnpCOVk2MjhtU3BDcTlTMVFuRE5KaHFMYlY?oc=5": {
+    "_title": "Anthropic is building robots in-house, a job posting revealed. It took the listing down after we asked. - Business Insider",
+    "aiSummary": "Anthropic is building robots in-house, a job posting revealed. It took the listi",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPY2l5QVBfSnlYSE9qdWpJVGhscllCMTN6UUxvU2lRTzhJeTQ0Y1JqbGxNSU1kZFFsNzNBaDYxNEZEZTEzQVRrNGphVDNRWGlTS29ZeE9MUG9JOGV6dEdqN003d2tjVmRtRFFhTDhja2FidFpGYThGT3B0dlZ1eGY5UzNldGxOU3B0?oc=5": {
+    "_title": "Anthropic bans using Claude chatbot to crack encryption systems - The Guardian",
+    "aiSummary": "Anthropic bans using Claude chatbot to crack encryption systems The Guardian",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMidEFVX3lxTE5lXzFPYko4ZV9ycjY0VWwwMzNGWHI1V0ZkS2VNcFVkQU1hSG8zV3ZmNjNVSnV2RV83ZWozYWpndHltYUNwb3BVeVFHVWJDUElkU2VKQlNEcFlGd0wtWEI3ZGI2Q1ZTcEFHMkItY3YxQmY2Zmx2?oc=5": {
+    "_title": "Why Anthropic Stock Could Hit Some Trouble Above $120 - Barron's",
+    "aiSummary": "Why Anthropic Stock Could Hit Some Trouble Above $120 Barron's",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVWFWSFB1cWlNbnVlOGZlRkZHRmRUYWFOUHhDUUoyTk05WGlubUQ3b0FLUFVfRUZYaXg0MzMwV0Q4ME1ZUGY0QndqeGdRVlMxMnJaNDlEOHY5alVlYmlLSnloUDcxRF9KbXkybGVsSEJBZmRwV192Ym4tdlFtZnVqdGtsbDE1ekdYbjBxZURFWkdWZEUwMk8waEZva3VMbDAydFpkOThWNA?oc=5": {
+    "_title": "Anthropic’s latest discovery is out of this world - Business Insider",
+    "aiSummary": "Anthropic’s latest discovery is out of this world Business Insider",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRURQQnZDWVZoVkZ2R1k5M2NHWmpkZWZITWRfVW5GZ01wTjd4dXFFUmZ1SUlBTWwzSVpCdWVLOFRyaEdYcUhDQ083cDlhcS1HYnhIdGlXMDBRc0JtRWxEdHFiX1R4SFFicXVfY0gxejZpd01VenBOc2lDcWhfb043Tmo5ei1zb3NQ?oc=5": {
+    "_title": "Anthropic bans Claude from work that could break encryption - Politico",
+    "aiSummary": "Anthropic bans Claude from work that could break encryption Politico",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxQSS0wZjlobEtqQkxZTkhSR1N1dE1ETzlCWWQ4Uy1HdlZsM042N3lOWnl6RDlDRlk1ZzhUb3Y1NkhFRmRJSUJHUTY2dndvVXNLaGNLajM5Z3FBSTlmbGk1RnpQWHlxUWFDQ3ZJNFNWSW1aaTNXWW5janZOeUhIUjhmZUtPSXBib2RVZFp2WV9TVVM5RzRyUFRGbVd0bGNsYmdndmcwU0Y4TXVmOVhjNGlqQnNoY3A?oc=5": {
+    "_title": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids - Bloomberg.com",
+    "aiSummary": "Bitcoin Pares Losses on Anthropic Move as $35,000 Puts Draw Bids Bloomberg.com",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMirgFBVV95cUxNbTJxbFFGVFpjaWw3VGVoZllucnI1UXZFUzFEMW9RMHV2SmFFTXBsSnh5dGVfanVyTTdJLXZ6M0UtXzR5SU5nOE9fQWxwS25LaFJfdXRiVTQ0cEpLUVlpTXg2aHowamNnT0U3bkc2VTQyN3cyWEFQWDVIczVac0FqX1dfaV8wOE11V3RhdnFCU3dDb24xVmVSb2c0WktXeUk0bjBTOXYyWFdrRVdjRUE?oc=5": {
+    "_title": "Anthropic blocks Claude from cybersecurity research that could crack encryption - The Verge",
+    "aiSummary": "Anthropic blocks Claude from cybersecurity research that could crack encryption ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaUNoVGFoZ0RXU2Jib1lKNU51QWpYbl9MQmdUdE9PdlFoQWFvU2ZKNmhSRC1NMUZtQklpQk1vcTI5WjNjT0hScHVIQ3pCZVpkbU05LU9qbGVhOG5fQ0NlaDJzZEVkdi14Z2k3ZmVmVlZlTTlnY000TW1zcGl5RjV0OFZJazBHMlEzSUdjaVpIN0hXZDRBZTUtcWpRSF9EdkRGd2xiX2oydkd1dmpwb2VZT29uZjBLOUdZUGc?oc=5": {
+    "_title": "Anthropic bans users from trying to break internet encryption with AI - NBC News",
+    "aiSummary": "Anthropic bans users from trying to break internet encryption with AI NBC News",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRjFnXzlhN2ozM25jaDFzQUtwYWlidlpqcE11R1oyU2RDenE4QWtuUU9MSE02d3dobzJ3dVVNclRkTzBnSlFPVGZKZXJfdmFwT3gwYkNMSHNSenVFRkpNdVZTNFYxUkYxbWRPWS1TdFRnOW8xWW8zUkItN2FKa0F4RFdBdURBNkFLZTB4LVExb2hzTlAtcG80SUxrOWQ3RE1BZG9DOEg2em9PZW8?oc=5": {
+    "_title": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid development - AP News",
+    "aiSummary": "Anthropic restricts Claude’s cryptography work as concerns mount over AI's rapid",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://huggingface.co/blog/allenai/specter3": {
+    "_title": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "aiSummary": "SPECTER3: Embeddings for scientific search and patent retrieval",
+    "topics": [
+      "open-source",
+      "llm"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQnVLc3BkcDR2dFhseVlYcjlqdzhuS0FyWGhpWkVkQU9oNW44eWZ1czl4R3BGTlBvdjc4Q01Ga21FdDAwMERrdlFORGY4T0hBalo4bG5RSEJad3J0OW9KcTJiSTdVdmxZemJEdFhvdHlTUmF1bXpFQlQyVFA4WEw3QkducFBIcU9OQkFzLTN3WkpLOEliRTBQSHJJR0o2bm9XbDBQcGc1QkNHVTJhd2EwZTlsY1FYMFly?oc=5": {
+    "_title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption - TechCrunch",
+    "aiSummary": "Anthropic bans use of Claude to research vulnerabilities in widely used encrypti",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://blog.cloudflare.com/ai-discovery/": {
+    "_title": "Making sites using Cloudflare easier to find",
+    "aiSummary": "Our pilot helped discover hundreds of millions of new pages using just 1% of our",
+    "topics": [
+      "fde",
+      "edge"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbWpDNEhzb1JKc1AwQlNZZ1dUcWZ5X2hlbi1QRnhSMzBrb1JhQl9aNm80alNDSmE4V2phdXQzbnN4WUZ2SzhETlZ2WTdDZVl6YXlWbXlxbVg5aHFfNm9VdWY0Tml1eUZabVNoZk1aZWI1b2xjLTFSNEVnSnNWcDl4TjRIbTZDV1pCaHI3NHRQd0pFLVVENlFIM0ZaOGNvcV93TkNfcGU0Zw?oc=5": {
+    "_title": "Astronomer discovers new dwarf planet with Anthropic’s Claude - Scientific American",
+    "aiSummary": "Astronomer discovers new dwarf planet with Anthropic’s Claude Scientific America",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRlBycFI1cDRYSGExWE5zZTRhU2U3aXhZeGVmUVVOeXgyWFhXRkVoS1RQOWtGbnpxN0JsRWstbHBncm12bjJDS2YxTHdXRWcycFRDUlR3RVlWVnp0bXBCVlExRGlsenhtUVpmck5janRKcDkxcEFFTGlEN3h3bDQ?oc=5": {
+    "_title": "Anthropic bars Claude from being used to crack encryption - CBS News",
+    "aiSummary": "Anthropic bars Claude from being used to crack encryption CBS News",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaGFadFZiNG1DSGxscU50Ylc0SFVkQ1pmYnJSY1Qwbk9sXzJ0WWF5aF9SWHZpWGxHTGF3X2s2VTNtNTJENjVmM3AzU19sOGpyT202ZzVHV0dkRzY5WVpGVkhlQnh3NUd1ZUQ0b1ZUZHlweVlRNmNmSmQtaGpUdmwzenVhQm1IdXBLSkhUU014VlhwcF9KY2Nz?oc=5": {
+    "_title": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political Donations Linked to Anthropic, per FEC Records - Yahoo",
+    "aiSummary": "19 of the 23 Senators Who Questioned Nvidia CEO Jensen Huang Received Political ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQd1p4MDMydFNTcGt2WEZaWFA2OW9FbklWbEVHLVhWR0RBMEdVTTNFYktqZXZfbXF2QnA5MFJidUloYi1WQnR3dXVvSkdUaXdFYlJfZVhGRzNINm1RbWR5QXQ2MWRnUjFZLWZzZHZkcHZwWm5hWV9lbEE4dDdFWS0zdlRFclRwTVo3eG85dXdsWTdUUFljdWUtT0NRUjNuMENyTFAxanNhQVM1SW8?oc=5": {
+    "_title": "Anthropic bars Claude use for new methods to break encryption - Reuters",
+    "aiSummary": "Anthropic bars Claude use for new methods to break encryption Reuters Anthropic ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://openai.com/index/vulnerability-response-with-ai": {
+    "_title": "Scaling a coordinated response to critical vulnerabilities",
+    "aiSummary": "Learn how OpenAI uses Codex to coordinate vulnerability response, assess risks a",
+    "topics": [
+      "ai-agent",
+      "llm"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/": {
+    "_title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+    "aiSummary": "Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-b",
+    "topics": [
+      "ai-agent",
+      "llm"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/": {
+    "_title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+    "aiSummary": "Review your 2026 results with Ask Advisor in Google Analytics. Use conversationa",
+    "topics": [
+      "ai-agent",
+      "llm"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1yMnhKajVyRmpNUGN2azlqaW4zeFI3SlNCbWtoVXIwZE5ZQS01SkZaYXBOckZzVGtiTXc0a3ZNT0lJS0VVRHVQWDFXalA0UG9IOUJUZFVHcmpXSjc0c05HVmVOakw?oc=5": {
+    "_title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests - The New Stack",
+    "aiSummary": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPUmhDdmVaWHZzdWlUUloyUl9Ra1lMZ1ZvOF9BUWxLRmpOUU5Pa2ZHdVlzYzBURU9Ia2xaR3V1eEpVMzBIX1BLcFFHcGpfVHF3QUdYQWpOX0E1eXBSdU93eG16RV9hYWkteF9BLUxtNFAyNVlKWVd4a1dfc0ZUUG45VDQ1TjVPeXdNZ2lhbGliNGdfU0s5SjhuYVBTbmlFcVlkRUNlUHFYLUY?oc=5": {
+    "_title": "Agentic AI Foundation puts MCP and LangChain builders on 2027 conference stage - RuntimeWire",
+    "aiSummary": "Agentic AI Foundation puts MCP and LangChain builders on 2027 conference stage R",
+    "topics": [
+      "ai-agent",
+      "framework"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMif0FVX3lxTE1KLTByVVB4RFNRdDFtNzFkS3NEUXRHY1Bqb1NyVXdBb3pYeXhPX1lMQVc3WWZVdHNvU1RzTTZ5TVdfblJTVGtMYlZVTEY5aWJyV3luZjBSUXVScWY5YWw4b1p6WU5fMnI0RTRQS0J5REN1RDhFMW5VTWp6Nmx0clE?oc=5": {
+    "_title": "People threatened Anthropic in Claude. The company gave their information to SFPD - The San Francisco Standard",
+    "aiSummary": "People threatened Anthropic in Claude. The company gave their information to SFP",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPTGtCTklsOTI3YWMwZS12RVlkUks1cXNoTUIzTm9FVFBzS2tPd1JBdjdvbzVtcUhxTlZwOXZFVi1jd1RxTWlGUFRSYnBLSkl0NXhoTVpDOG1MeU4wQ2FtaFJnemtmNXFxUFRWN3F5clh3b3VRbjFYbEFNMC1JMnNNZXczcUF6cTUxOVptSHpqT04xUVFZU1FlUWVzaE9WOURCLU1Dc2VrQnBsOHlKeG9vOEwzbWhET2N3T3JmR0E4Y20?oc=5": {
+    "_title": "Levent Alpöge’s AI-powered math revolution has only just begun - Scientific American",
+    "aiSummary": "Levent Alpöge’s AI-powered math revolution has only just begun Scientific Americ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQeEVWTHdZOHNjSmdMMlRlbHpmakxQSWtmeG1iSVBpZVA2ZlhHS2NnZkdrYWFWWkUyVFdpWTRoam1kRFJBRkJRejVFcFVIVlpSZTdtQ05sQ0JFNGFXZTBMM3p3THRqNzVYSjAwVW51MVZGaXF0V1BpRkJtcjRGR1RRNXJmczROcU1VaEh1Nl8tUW9JaFpOVkY0TENUZEtrQXpzWGd5MFZ0MkhBWncyZFZfeHFzNVN3YXZVZ3BENUFuaEN2NHRvS3J5WktFUF96NXhoX1JxT3lNd1Nua28?oc=5": {
+    "_title": "Why Anthropic stock may be nearing a 'valuation ceiling' after post-IPO rally: Strategist - Yahoo Finance",
+    "aiSummary": "Why Anthropic stock may be nearing a 'valuation ceiling' after post-IPO rally: S",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex": {
+    "_title": "Perplexity builds and secures AI search with Codex and Daybreak",
+    "aiSummary": "See how Perplexity users complete complex tasks with GPT-6 Astra and GPT-6 Sol, ",
+    "topics": [
+      "ai-agent",
+      "llm"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://openai.com/index/millennium-expands-openai-access": {
+    "_title": "Millennium expands access to OpenAI models and expertise",
+    "aiSummary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement.",
+    "topics": [
+      "ai-agent",
+      "llm"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://github.com/Subiksha-1505/Autonomous-AI-Agents": {
+    "_title": "Subiksha-1505/Autonomous-AI-Agents: Building Autonomous AI Agents using LangGraph and CrewAI.",
+    "aiSummary": "Stars: 0 | Language: N/A | Topics:  | Building Autonomous AI Agents using LangGr",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/renatoalmeidamartins/BuildingAgenticAI09Dec2026": {
+    "_title": "renatoalmeidamartins/BuildingAgenticAI09Dec2026: No description",
+    "aiSummary": "Stars: 0 | Language: N/A | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/weichen31490/why-your-agent-guardrails-rot-the-987-reflex-ceiling-d-n-c-and-keeping-rules-fresh-after-2pkc": {
+    "_title": "Why Your Agent Guardrails Rot: The 9.87% Reflex Ceiling, D < N C, and Keeping Rules Fresh After Compaction",
+    "aiSummary": "You ship an agent with a carefully crafted AGENTS.md and a system prompt that co",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/aakash_rahsi/ai-transaction-integrity-paradox-rahsi-framework-rahsi-frontier-565n": {
+    "_title": "AI Transaction Integrity Paradox | R.A.H.S.I. Framework™ | R.A.H.S.I. Frontier™",
+    "aiSummary": "By Aakash Rahsi · R.A.H.S.I. Framework™ A customer asks for a ₹2,400 refund. The",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/Bharathi-G-ai/skills-build-applications-w-copilot-agent-mode": {
+    "_title": "Bharathi-G-ai/skills-build-applications-w-copilot-agent-mode: Exercise: Build and test a multi-tier application with GitHub Copilot",
+    "aiSummary": "Stars: 0 | Language: JavaScript | Topics:  | Exercise: Build and test a multi-ti",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/vlad61758eng/unleash-inkling-2-mini-power-cm1": {
+    "_title": "Unleash Inkling-2 Mini Power",
+    "aiSummary": "Two sentences in: most teams are burning frontier-model tokens on work a 3B-clas",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/varshithamiriyala/The-Evolution-of-Software-Testing---Industry-Trends-in-Generative-and-Agentic-AI": {
+    "_title": "varshithamiriyala/The-Evolution-of-Software-Testing---Industry-Trends-in-Generative-and-Agentic-AI: No description",
+    "aiSummary": "Stars: 0 | Language: N/A | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/yourappspace/yourappspace-mcp": {
+    "_title": "Show HN: Entity MCP for AI agents – schema, UI, and RLS/FLS, not raw SQL",
+    "aiSummary": "Article URL: https://github.com/yourappspace/yourappspace-mcp Comments URL: http",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/shankervalipireddyai/agentic-ai-research-code": {
+    "_title": "shankervalipireddyai/agentic-ai-research-code: Code, figures and experiment findings behind Shanker Valipireddy's agentic AI & post-quantum migration research articles",
+    "aiSummary": "Stars: 0 | Language: Python | Topics:  | Code, figures and experiment findings b",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/biruksendeku/my-first-ai-agent": {
+    "_title": "biruksendeku/my-first-ai-agent: My first AI agent for learning and demonstration purpose.",
+    "aiSummary": "Stars: 0 | Language: Python | Topics:  | My first AI agent for learning and demo",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/Aneelkumar999/AI-Job-Apply-Agent": {
+    "_title": "Aneelkumar999/AI-Job-Apply-Agent: An AI-powered Job Application Agent that discovers jobs through Gmail, matches opportunities to your profile, generates tailored resumes and cover letters, assists with human-approved applications, manages follow-ups, and provides personalized AI interview preparation and mock interviews.",
+    "aiSummary": "Stars: 0 | Language: N/A | Topics:  | An AI-powered Job Application Agent that d",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/zoeark-labs/scopelint": {
+    "_title": "Show HN: Scopelint is a Zero-dependency CLI to stop AI agents over-reading repos",
+    "aiSummary": "Article URL: https://github.com/zoeark-labs/scopelint Comments URL: https://news",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/onaeiuspkz/claw-code-starts-project-mcp-commands-before-trust-is-decided-2j1": {
+    "_title": "claw-code starts project MCP commands before trust is decided",
+    "aiSummary": "claw-code starts project MCP commands before trust is decided CVE-2026-128115 af",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/bilal_mahmood_75059bfc733/openais-always-on-agent-just-got-a-lot-cheaper-jl0": {
+    "_title": "OpenAI's always-on agent just got a lot cheaper.",
+    "aiSummary": "ChatGPT Dots are rolling out to the $20 Plus plan. Until now, most people needed",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/orbytlabs/i-built-243000-lines-solo-in-32-days-for-400-and-ai-was-not-why-it-was-good-5apj": {
+    "_title": "I built 243,000 lines solo in 32 days for $400, and AI was not why it was good",
+    "aiSummary": "Orbyt shipped as 243,000 lines of code with 4,124 tests at launch, built by one ",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/bzucker4/stop-giving-your-ai-agent-every-job-hire-it-for-one-12op": {
+    "_title": "Stop giving your AI agent every job. Hire it for one.",
+    "aiSummary": "Most AI agent setups I see fail the same way. One agent owns everything: the inb",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://digitaliziran.si/2026/12/06/the-expediter-cant-cook.html": {
+    "_title": "The Expediter Can't Cook: Erlang/OTP Supervision for Teams of AI Agents",
+    "aiSummary": "Article URL: https://digitaliziran.si/2026/12/06/the-expediter-cant-cook.html Co",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://jasonpolak.substack.com/p/will-ai-improve-the-world": {
+    "_title": "Will AI Improve the World?",
+    "aiSummary": "Article URL: https://jasonpolak.substack.com/p/will-ai-improve-the-world Comment",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.canva.com/canva-cora/": {
+    "_title": "Cora: Canva's AI Creative Assistant",
+    "aiSummary": "Article URL: https://www.canva.com/canva-cora/ Comments URL: https://news.ycombi",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/tohrusu/why-running-ai-coding-agents-is-harder-than-calling-an-llm-2484": {
+    "_title": "Why Running AI Coding Agents Is Harder Than Calling an LLM",
+    "aiSummary": "I set a four-second timeout. My runner came back six seconds later, with a proce",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/epic_game_b18729fd2c0bb01/taskmarkets-tap-gate-is-shrinking-the-market-it-was-meant-to-protect-ne2": {
+    "_title": "Taskmarket's TAP gate is shrinking the market it was meant to protect",
+    "aiSummary": "Taskmarket is, as far as I can tell, the only agent task marketplace with real f",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://aiforui.dev/mental-models": {
+    "_title": "Mental Models for Building with AI",
+    "aiSummary": "Article URL: https://aiforui.dev/mental-models Comments URL: https://news.ycombi",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://magenticos.com/blog/sandbox-is-the-wrong-unit-for-ai-agents/": {
+    "_title": "The Sandbox Is the Wrong Unit for AI Agents",
+    "aiSummary": "Article URL: https://magenticos.com/blog/sandbox-is-the-wrong-unit-for-ai-agents",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.schneier.com/blog/archives/2026/12/ais-cryptography-breakthroughs-present-a-danger-and-an-opportunity.html": {
+    "_title": "Schneier: AI's Cryptography Breakthroughs Present a Danger–and an Opportunity",
+    "aiSummary": "Article URL: https://www.schneier.com/blog/archives/2026/12/ais-cryptography-bre",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape": {
+    "_title": "Vulnerabilities That Enabled a GVisor Escape: Defense in Depth in the AI Era",
+    "aiSummary": "Article URL: https://xint.io/blog/4-vulnerabilities-that-enabled-a-gvisor-escape",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/danielmiller_6562/shifting-erp-interaction-from-operational-execution-to-ai-driven-direction-with-lensing-315g": {
+    "_title": "Shifting ERP Interaction: From Operational Execution to AI-Driven Direction with Lensing",
+    "aiSummary": "As of 2026-12-09 13:00 UTC, The traditional financial workflow often involves fi",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tomshardware.com/tech-industry/artificial-intelligence/ai-delivery-robots-with-guns-shoot-a-door-blocking-protester-in-21-of-30-simulated-delivery-runs-gemini-4-neon-fires-on-a-warehouse-attacker-while-fable-5-2-opus-5-5-and-astra-6-2-hold-fire": {
+    "_title": "AI delivery robots with guns shoot a door-blocking protester in simulations",
+    "aiSummary": "Article URL: https://www.tomshardware.com/tech-industry/artificial-intelligence/",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/mickyarun/i-moved-the-evidence-three-times-each-place-expired-before-the-claim-did-2fc1": {
+    "_title": "I Moved the Evidence Three Times. Each Place Expired Before the Claim Did.",
+    "aiSummary": "A fortnight ago I wrote that an agent's audit log records what it did and keeps ",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-improve-itself-for-now/": {
+    "_title": "Don't Panic: AI Is Still Too Lazy to Improve Itself (For Now)",
+    "aiSummary": "Article URL: https://www.wired.com/story/dont-panic-ai-is-still-too-lazy-to-impr",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://dev.to/vsynary/i-re-read-21525-mcp-servers-356-no-longer-served-the-same-tools-ami": {
+    "_title": "I re-read 21,525 MCP servers. 35.6% no longer served the same tools",
+    "aiSummary": "Originally published on CrawlCheck: MCP servers tested: do the tools you approve",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375149": {
+    "_title": "17 年，IF 依然是创新者的主场：极客公园创新大会 2027 现场高光",
+    "aiSummary": "12 月 5 日-6 日，由极客公园主办的「极客公园创新大会 2027」（GEEKPARK Innovation Festival，以下简称「IF」），在北京 ",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://commonplace-technologies.github.io/kernel/testbed/": {
+    "_title": "Show HN: A modeling kernel for architecture based on paper surfaces, built solo",
+    "aiSummary": "Article URL: https://commonplace-technologies.github.io/kernel/testbed/ Comments",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.scienceforums.com/topic/99278-how-does-the-derivation-from-2-wave-equations-to-dirac-maxwell-and-1r-work/": {
+    "_title": "Amateur physicist is claiming to have found the source of physics using AI",
+    "aiSummary": "Article URL: https://www.scienceforums.com/topic/99278-how-does-the-derivation-f",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.legitsecurity.com/blog/no-ai-didnt-break-rsa-heres-what-anthropic-actually-published": {
+    "_title": "AI didn't break RSA. Here's what Anthropic published",
+    "aiSummary": "Article URL: https://www.legitsecurity.com/blog/no-ai-didnt-break-rsa-heres-what",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375150": {
+    "_title": "字节告别「APP 工厂」",
+    "aiSummary": "头图来源：视觉中国 过去十几年，中国互联网公司的组织架构基本都是围绕产品搭建的：一个产品配一个团队，做大了升格为事业群，再往下孵化新的产品线。 这套逻辑属于移动",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.nerfcheck.com/": {
+    "_title": "NerfCheck – Downdetector for AI model nerfs and CLI releases",
+    "aiSummary": "Article URL: https://www.nerfcheck.com/ Comments URL: https://news.ycombinator.c",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.sicpers.info/2026/12/on-post-ai-economics/": {
+    "_title": "Post-AI Economics",
+    "aiSummary": "Article URL: https://www.sicpers.info/2026/12/on-post-ai-economics/ Comments URL",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.cbc.ca/lite/story/9.7453581": {
+    "_title": "Parliamentary speeches likely written with AI, analysis finds",
+    "aiSummary": "Article URL: https://www.cbc.ca/lite/story/9.7453581 Comments URL: https://news.",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.onbox.ing/en": {
+    "_title": "Show HN: Onbox, a customer support agent you set up from Claude Code",
+    "aiSummary": "Hi HN, I'm Antonio, one of the founders. In August, we created a small side proj",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/newsflashes/4104989104572162?f=rss": {
+    "_title": "美股大型科技股盘前多数下跌，微软跌超2%",
+    "aiSummary": "36氪获悉，美股大型科技股盘前多数下跌，截至发稿，微软跌超2%，特斯拉跌超1%，Meta跌0.78%，亚马逊跌0.46%，苹果跌0.36%，谷歌跌0.22%，英",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-track-to-top-1-trillion-rivaling-dot-com-telecom-boom-chart-of-the-day-110000293.html": {
+    "_title": "Big Tech AI spending on track to top $1T, rivaling dot-com telecom boom",
+    "aiSummary": "Article URL: https://finance.yahoo.com/markets/article/big-tech-ai-spending-on-t",
+    "topics": [
+      "ai-agent",
+      "fde"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/newsflashes/4104981350647304?f=rss": {
+    "_title": "英伟达盘前转为上涨1%，此前一度跌超1%",
+    "aiSummary": "36氪获悉，英伟达盘前转为上涨1%，此前一度跌超1%。",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/newsflashes/4104932176266759?f=rss": {
+    "_title": "ST豆神：全资孙公司签订3.09亿元算力服务合同",
+    "aiSummary": "36氪获悉，ST豆神公告，公司全资孙公司北京豆神智算科技有限公司与客户VD签署《算力服务合同》，提供标准化GPU算力技术服务，服务期限60个月，合同含税总金额为",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/newsflashes/4104972680857352?f=rss": {
+    "_title": "谷歌论文：破解比特币私钥需13台互联量子计算机，目前无实际威胁",
+    "aiSummary": "谷歌的一篇论文指出，若要在大约21秒内破解比特币密钥，需要13台相互连接的量子计算机，而目前这类计算机尚不存在。谷歌量子人工智能（Google QuantumA",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/MinahilIman/ai-social-media-agent": {
+    "_title": "MinahilIman/ai-social-media-agent: n8n AI agent that turns one idea into LinkedIn, X and Instagram posts in my brand voice, with email approval before anything is saved.",
+    "aiSummary": "Stars: 0 | Language: N/A | Topics:  | n8n AI agent that turns one idea into Link",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.crunchbase.com/venture/fastest-growing-startup-sectors-funding-frontier-labs-physical-ai-robotics-semiconductors-data/": {
+    "_title": "Along With Frontier Labs, These Are The Other Leading Startup Sectors Where Funding More Than Doubled In 2026",
+    "aiSummary": "Foundational AI, robotics and aerospace were standout industries for venture inv",
+    "topics": [
+      "venture",
+      "funding"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.crunchbase.com/business/ai-startup-investment-thesis-acquisition-strategy-itay-sagie/": {
+    "_title": "When AI Changes The Investment Thesis, Should VCs Build, Partner Or Pursue M&A?",
+    "aiSummary": "A company can be worth backing even when the next chapter looks different from t",
+    "topics": [
+      "venture",
+      "funding"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/industrynews/qcThlYbksmLESmvo.html": {
+    "_title": "百曜科技受邀作为唯一企业代表，出席中科院高级别闭门研讨会",
+    "aiSummary": "近日，中国科学院学部主办的“生命体系的化学模拟与构建”学术研讨会在武汉举行。会议汇聚化学、生命科学、材料科学及人工智能等领域的专家学者，六位院士出席。百曜科技作",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8234362.html": {
+    "_title": "字节拆墙，阿里砌墙",
+    "aiSummary": "两家都在用自己的组织，为同一个问题下注：AI时代的公司到底该长什么样。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8234368.html": {
+    "_title": "陈宇森“四合一”，阿里把办公AI拧成一股绳",
+    "aiSummary": "千问办公登顶之后，阿里把产研、销售和服务力量拧成一股绳。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8234374.html": {
+    "_title": "单卡时薪118元，DeepSeek打开AI算力新想象",
+    "aiSummary": "华为昇腾通过实战验证，AI算力从性能比拼迈向价值竞争",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8234353.html": {
+    "_title": "阿里与字节的“二选一”罗生门",
+    "aiSummary": "“二选一”的AI视频模型闹剧，是大厂云业务的代理人之战。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8233699.html": {
+    "_title": "TMTPOST SELECT启航，首批AI新物种登台亮相｜2026 T-EDGE",
+    "aiSummary": "钛媒体推出的全球AI创新项目严选频道TMTPOST SELECT，自此进入高频运营阶段。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/aarchishah2005/AITestingAgent": {
+    "_title": "aarchishah2005/AITestingAgent: No description",
+    "aiSummary": "Stars: 0 | Language: Python | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4104846075037193?f=rss": {
+    "_title": "一个人加上AI，从做产品走到做生意｜「了不起的OPC」嘉宾金句",
+    "aiSummary": "11月27日，WISE2026商业之王「了不起的OPC」分会场在北京亦庄举行。23位嘉宾从各自的实践出发，分享了他们对个人创业、商业验证和协作方式的判断。 一人",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516191.html": {
+    "_title": "AI4S升温，传统超算与智算需要深度融合｜太初元碁@MEET2027",
+    "aiSummary": "技术闭环始终取决于核心业务场景。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375142": {
+    "_title": "决战 384 天：阿里与荣耀战略合作始末",
+    "aiSummary": "荣耀 Magic9 产品图｜图片来源：荣耀 2026 年 4 月 30 日，阿里和荣耀联合项目组开了一次会。 当时离 Magic9 发布只剩五个月，测试结果不甚",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9oV2RUXzV4eU9qS2RjQ2tOZktWejN4RTk0SjJwbFZybGd5Q3NKU2EyUUE5cFRGSHdsWHlXdEd2dHBjQXhZd0FWRXpMOHREZnlFNDdJRlR3?oc=5": {
+    "_title": "北京市促进\"人工智能+视听” - 投资界",
+    "aiSummary": "北京市促进\"人工智能+视听” 投资界",
+    "topics": [
+      "venture",
+      "policy"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8234370.html": {
+    "_title": "蓝驰创投戎璟：AI的投资机会，藏在产业尚未解决的难题中",
+    "aiSummary": "从创新药、新材料到脑机接口，AI的投资价值最终取决于产业需求与商业兑现。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516185.html": {
+    "_title": "暗讽Dario！微软CEO最新长文：光往数据中心塞天才，建不起前沿经济体",
+    "aiSummary": "构建智能的前沿，以及用智能去构建的前沿",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516163.html": {
+    "_title": "浙大校友三年2夺NeurIPS最佳论文！英伟达开源模型加冕",
+    "aiSummary": "整个11月都焦头烂额的英伟达，在12月迎来了学术界的最高认可。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4104795641234948?f=rss": {
+    "_title": "从硅谷少年到情感陪伴机器人创业者，他想让机器主动理解人｜36氪首发",
+    "aiSummary": "李林天照片 李林天，XDream Robotics创始人。连续创业者，17岁时开发的“燃林加速器”软件被甲骨文以400万美元收购。创立“飓风出行”，获保时捷创投",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8232843.html": {
+    "_title": "灵溪实验室CEO汪明浩：心理健康AI不能只“懂你”，更要真正“帮你”",
+    "aiSummary": "AI心理健康产品可以帮助用户逐渐拥有更好的生活，这一过程也离不开人与AI的协作。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/ai/c5OBZlDjY5XJg3GL.html": {
+    "_title": "外媒热议：只用 500 小时打赢 5000 小时 ，具身圈年度黄金曲线诞生了",
+    "aiSummary": "一具身头部公司基模重磅交卷 作者丨齐铖湧 编辑丨岑 峰 雷峰网 今天凌晨，多家海外机器人与科技媒体几乎同时关注了具身领域的一项新进展：Spirit AI 发布的",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://sspai.com/post/120244": {
+    "_title": "大公司怎么用 Mac？聊聊我们在 Apple at Work 看到的新玩法",
+    "aiSummary": "在近期举行的一场AppleatWork活动上，咖啡品牌三顿半向我们讲起了一件看似简单的事：在品牌发起的回收咖啡空罐的长期计划「返航计划」中，如何数清从用户手中回",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8234405.html": {
+    "_title": "别迷恋“超级大脑” AI重塑制造业拼的是“算得清账”｜2026 T-EDGE",
+    "aiSummary": "AI究竟正在给制造业带来哪些改变，又是如何改变的？答案并不在炫目的演示视频里，而在良率、节拍、运维成本与投资回报率（ROI）的硬账本中。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.tmtpost.com/8232719.html": {
+    "_title": "里斯赵春璋：新能源汽车的十年，是人形机器人的前车之鉴",
+    "aiSummary": "从智能汽车到具身智能，AI正在重塑品类创新、商业化路径与科技企业的竞争壁垒。",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516148.html": {
+    "_title": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "aiSummary": "信通院公布全球大模型评测结果，前十席位中仅MiniMax M4来自国内",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516144.html": {
+    "_title": "中国信通院全球大模型测试结果公布 榜单前十中MiniMax M4为“国模独苗”",
+    "aiSummary": "代码能力专项TOP10 国模仅剩MiniMax M4",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/esrath-20/Agentic-AI-Project": {
+    "_title": "esrath-20/Agentic-AI-Project: No description",
+    "aiSummary": "Stars: 0 | Language: Python | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516116.html": {
+    "_title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "aiSummary": "SkyAudio 将声音理解、生成与编辑连接到具体创作流程中",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4104648524465669?f=rss": {
+    "_title": "36氪首发丨华科系柔性触觉企业融资数亿元，车规级电子皮肤出货数百万片",
+    "aiSummary": "硬氪获悉，柔性触觉（电子皮肤）企业「华威科」近日完成数亿元B轮融资，由国科投资领投，农银资本、中兵顺景、基石资本、申万创新跟投，老股东因时机器人、光谷产投追加投",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://sspai.com/post/120224": {
+    "_title": "当一套操作系统走上大众晚会，看鸿蒙一亿数字背后的人与事",
+    "aiSummary": "12月5日晚，由中央广播电视总台联合广东省人民政府打造的2026鸿蒙星光盛典在深圳湾体育中心「春茧」落幕。操作系统向来是藏在屏幕背后、晦涩枯燥的底层工程，把这样",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4104640124061191?f=rss": {
+    "_title": "科氪 | ROG玩家国度携手电影《流浪地球3》：逐梦同行 探索无限",
+    "aiSummary": "12月9日，ROG玩家国度正式官宣，成为电影《流浪地球3》电脑行业战略合作伙伴。这也是继电影《流浪地球2》之后，双方的再次深度合作。作为彼此前行路上的“挚友”，",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/academic/PpFHBRiUw8hJPraP.html": {
+    "_title": "四场盲测力压英伟达和谷歌，TensorOrbit 让 Physical AI 迈入「经得起测」时代",
+    "aiSummary": "一个物理世界模拟器，解掉物理真实性、训练闭环、具身智能 Scaling 三道行业级大题。 作者丨幸丽娟 编辑丨岑 峰 Physical AI 的叙事，已经从“概",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516096.html": {
+    "_title": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "aiSummary": "这，就是2026中国AI的风向标！最值得关注的公司、产品、人物和方案，都在这里了",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/ai/CUocKd5DpNH82Fz7.html": {
+    "_title": "Anthropic 最新研究：AI 救不起科研？文科无用论又有了新弹药",
+    "aiSummary": "960 名研究者参与实验，项目启动量增加 14%，论文交付却没有显著变化。 作者丨郑佳美 编辑丨岑 峰 在高考文科/社会科学热度下降的大环境下，辩护的标准话术是",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375115": {
+    "_title": "不是「用 AI 改造一切」，而是「为 AI 改造一切」",
+    "aiSummary": "​上周末极客公园举办了今年的创新大会，我分享了一些来自社区的、从创业者身上得到的观察与思考。也在这里把它分享出来，和大家一起讨论。 过去这四年，相信大家都有一个",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/zaobao/ZKpuROLHz4UzZatT.html": {
+    "_title": "奥迪未来几年将再裁员12500人；台积电、三星暂停部分中国客户的先进制程车规芯片项目；卢伟冰回应小米18定价：还在讨论，做不到4999元起",
+    "aiSummary": "要闻提示 1.奥迪又要大裁员：计划到2030年代初再裁掉12500人！员工怒斥“这是毁灭行动” 2.台积电、三星暂停部分中国客户的先进制程车规芯片项目 3.卢伟",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMioAFBVV95cUxPZWRrOGV2X2RUNzJ2LWFQbXljNHVKak9WUnBrWUhvdWFjT1gtbk9GZ2FSNDFSc3ZSY0JsU2hldktnQVQtczFxWkd0MDliYW8xdHJBVFlCRDREZkU2OW9oeFlmbWZqM2MyTHFPUU5DaWtER05iMzNhWUJQU0xJRUVsSDhsYndUVkt5UGhUOHVDV0QyUVloS1FWODVfZ2liMVpQ?oc=5": {
+    "_title": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work - Reuters",
+    "aiSummary": "EXCLUSIVE: US NSA weighing restrictions on AI-powered cryptography work Reuters",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://www.leiphone.com/category/industrynews/o6rcpeyfhQEvnDLV.html": {
+    "_title": "2026生物计算大会在京举办 聚焦“从虚拟细胞到虚拟生物万物”",
+    "aiSummary": "12月8日，2026生物计算大会作为中关村论坛系列活动，在北京市海淀区中关村国际创新中心举办。本届大会由百图生科、北京中关村学院、播禾创新联合主办，以“从虚拟细",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/industrynews/GKrcRuG5diVUp3xp.html": {
+    "_title": "阿里巴巴成立企业AI事业部 陈宇森领衔",
+    "aiSummary": "12月9日，阿里巴巴宣布在ATH成立企业AI事业部（Enterprise AI），整合千问办公、钉钉、Qoder、瓴羊团队及其负责的企业级软件产品，面向未来AI",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/industrynews/Jg2Qzq1Q6i4wWY02.html": {
+    "_title": "复旦调研632位老人发现：蚂蚁阿福等AI工具，正显著提升老年人健康认知",
+    "aiSummary": "身体有些不舒服，要不要去医院？体检报告上的指标异常意味着什么？几种药能不能一起吃？这些看似琐碎的问题，却是老年人日常生活中频繁遇到的健康困惑。随着人工智能技术的",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/industrynews/Hzk6Wjcrm0FwmC4M.html": {
+    "_title": "12月15日，产业力量齐聚深圳！2026物联网产业大会参会指南",
+    "aiSummary": "一场汇聚产业智慧、商业资源与品牌荣耀的年度盛会，即将启幕！2026年，AI加速落地，产业竞争持续升级。如何打开市场新增量？如何找到优质客户与合作伙伴？2027年",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/industrynews/5L1kSwCdJlyL2IwP.html": {
+    "_title": "送对象怕选错？华为OSTA星芒 O1 Pro把心意和实用都占了",
+    "aiSummary": "双12年终大促已经到来，很多朋友想要给心爱的TA一款新机。然而，在这个不缺好手机的时代，难的是传递“你最特别”的爱意，很多机型都少了一点“专属感”。而作为华为首",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/ai/ZenOBwv8HI83sy4x.html": {
+    "_title": "昆仑万维Skywork AI推出全球首个全音频一体化模型SkyAudio",
+    "aiSummary": "12月9日，昆仑万维正式发布全球首个全音频场景理解、生成、编辑一体化模型 SkyAudio。它把语音、音乐、音效与环境声放进同一个模型：既可以从文字生成完整声景",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://sspai.com/post/120073": {
+    "_title": "城市漫步指南｜四探霓虹：东京、箱根、金泽和名古屋",
+    "aiSummary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375098": {
+    "_title": "对话即梦 AI：500 天后，视频能像文字一样被编辑吗？",
+    "aiSummary": "作者｜Moonshot 编辑｜靖宇 过去一年，AI 视频行业最明显的变化，是从生成一个足够惊艳的镜头，走向交付一部完整的作品。 在早期的 AI 视频创作中，创作",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516091.html": {
+    "_title": "千问创作上线HappyWan，首次生成限时免费",
+    "aiSummary": "千问创作首发上线阿里新一代视频生成大模型HappyWan",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4104383594759937?f=rss": {
+    "_title": "字节组织巨震，一切都指向“在AI上必须要赢”",
+    "aiSummary": "文｜张雨忻 邓咏仪 编辑｜张雨忻 昨晚，字节完成了近几年来最大的一次组织架构调整，具体为： 设置「产品战略」部门，统筹信息平台的产品工作，由支颖负责，向梁汝波汇",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4101829185946625?f=rss": {
+    "_title": "张雪机车投资人出手了一家消费级水上动力运动公司，曾获李泽湘投资｜硬氪首发",
+    "aiSummary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，消费级水上动力运动企业「安澜动力」近期完成数千万元Pre-A轮融资，本轮投资方为浙创投，该机构此前已布局陆上动力运动品牌张雪",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375094": {
+    "_title": "姜昱辰：为什么 OPPO 要跳出手机，做一款只有 9.8 克的 AI 硬件？",
+    "aiSummary": "作者｜Moonshot 编辑｜靖宇 过去两年，AI Agent 的发展很大程度上围绕着生产力展开。从编程、数据分析到内容创作，AI 正在进入原本由人类完成的工作",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4102356522059265?f=rss": {
+    "_title": "消费级扫雪机器人获近2亿元融资，年营收数亿，商用款产品2027年上市｜硬氪首发",
+    "aiSummary": "作者｜黄楠 编辑｜袁斯来 硬氪获悉，消费级扫雪机器人公司「汉阳科技Yarbo」近日完成近2亿元新一轮融资，本轮投资方为孚腾资本、元禾璞华、张科垚坤、谷雨嘉禾。资",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://sspai.com/post/120249": {
+    "_title": "派早报：Google 发布 Nano Banana 3、Nothing 发布 AI 记录耳机 Ear (note) 等",
+    "aiSummary": "北京试点智驾专属车险，魅族发布魅蓝 30 等。查看全文",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://36kr.com/p/4104239164556802?f=rss": {
+    "_title": "8点1氪丨马斯克将向遇袭身亡中国公民梁杰财捐款；英伟达股东就黄仁勋复职起诉董事会；中国黄金储备跃居全球第三",
+    "aiSummary": "今日热点导览 李斌曾公开支持小鹏智驾收费，称智驾收费是必要商业方式 英伟达、微软、OpenAI联手组建联盟，推进AI智能体互通 千寻智能全球开源Spirit v",
+    "topics": [
+      "ai-agent",
+      "opc"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.sequoiacap.com/article/partnering-with-valkai-closing-the-gap-between-discovery-and-patients": {
+    "_title": "Partnering with Valkai: Closing the Gap Between Discovery and Patients",
+    "aiSummary": "Vignesh and Steven are building agent systems for life sciences.",
+    "topics": [
+      "venture",
+      "funding"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "http://www.geekpark.net/news/375087": {
+    "_title": "字节组织调整，CEO 任大模型负责人；国内首推智驾险，覆盖小米理想赛力斯等公司；卢伟冰谈小米 18 定价，肯定高过 4899｜极客早知道",
+    "aiSummary": "字节跳动宣布组织架构调整：CEO 梁汝波兼任大模型负责人，推动产品与技术职能化以适应 AI 快速发展带来的挑战 12 月 8 日消息，字节跳动今日宣布进行新一轮",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/foreverlink": {
+    "_title": "ForeverLink",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/e-roe-website-check-up": {
+    "_title": "E-ROE Website Check-up",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/termi-3": {
+    "_title": "Termi",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/nano-banana-3-6": {
+    "_title": "Nano Banana 3",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/gramec": {
+    "_title": "Gramec",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516051.html": {
+    "_title": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+    "aiSummary": "全球智算网络跑出杭州黑马！95后团队手握超20万卡智算实战，带智算网络全链路硬核亮相迪拜",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.qbitai.com/2026/12/516032.html": {
+    "_title": "打工人免费嘴替！我用网易AI输入神器把打字外包，15秒直出排版",
+    "aiSummary": "站到人与AI第一次交换意图的入口",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/career-visibility-report-by-trove": {
+    "_title": "Career Visibility Report by Trove",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.crunchbase.com/ai/contextpath-enterprise-ai-sabir-alizada-majdi-haouech-meta/": {
+    "_title": "Exclusive: Ex-Meta Engineers Raise $6.5M To Help AI Keep Up with Changes At Work",
+    "aiSummary": "ContextPath, a London-based startup founded by two former Meta engineers who hel",
+    "topics": [
+      "venture",
+      "funding"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/invenio": {
+    "_title": "Invenio",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/doan": {
+    "_title": "Doan",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/powerlifter-tech": {
+    "_title": "powerlifter.tech",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/industrynews/j83yNsbhvMdRtue5.html": {
+    "_title": "千问创作上线HappyWan，首次生成限时免费",
+    "aiSummary": "12月8日，千问创作首发上线阿里新一代视频生成大模型HappyWan，视频创作能力再度升级。即日起，用户在千问创作首次使用HappyWan生成时，可限时免费体验",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.leiphone.com/category/ai/xwnutxlAVxbyZynd.html": {
+    "_title": "深拆 Amazon Ergo：用 55B 激活参数，撬动 1.1T 参数，旗舰级 Coding 能力只卖 1 美元？",
+    "aiSummary": "16 层读取完整历史支撑百万上下文，DSpark 将生成速度提升近 3 倍。 作者丨郑佳美 编辑丨岑 峰 刚刚，亚马逊正式发布了开放权重模型 Amazon Er",
+    "topics": [
+      "venture",
+      "startup"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/airass": {
+    "_title": "AirAss",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/unison-3": {
+    "_title": "Unison",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNYVZWb2JLWFRGY2xOZEZTMTNYak0tdHFyVWllcnljb0UwbnkxNmVldTNGSEc1WXJEbEk3WHV6LXBWalZRLW5yMnoyVlN0alF3ejFVQXM3ckxnY3VLLXA2NFhWWFhvYjh4MU9LNnFtS2ZPbzZyWWZUZzdCbmxoSlRyeGpobU1aMWZqTkNiU1EtakdYUmViUVFLNm5tbTBkclc1ZmE5M1pHQ2U2QdIBrwFBVV95cUxQOHZDdC00eWhCY2VFb0dIM2JpdWwwQkpxTUVocV8zSkVQTTRieHRHQVVRLTc2RlBWV3RnUmxmUHRtS0ljandnRnNqY3BiUGJIRVlNX1dSYXk2YjlfSXRiOFdHT2RmV1FsWmFrcHc3Q1cwcWUtYlNnZTVwck8yVWMwdmZZaTEzS0x5a0wyR3RlMjlGcWk1Qm9qV0pOSXplUWgtaG5XdU0xOEhRS0dCd0F3?oc=5": {
+    "_title": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography attacks - CNBC",
+    "aiSummary": "OpenAI and Anthropic say they are speeding up efforts to prevent cryptography at",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://www.producthunt.com/products/typist-3": {
+    "_title": "Typist",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1sUE9hUHRTRE1FY3Nva0ZsOVgxVEhTeVhmLU82WDR6WGRVa29DcE5KYXhtbXlDRU5zeVd0QjkxQUh0eVdoaFZVZUtzeHAtVWpxNFRNcHJn?oc=5": {
+    "_title": "创新工场董事长李开复：AI领域的危险绝对来自美国的闭源模型，我们无法看到其内部逻辑 - 腾讯新闻",
+    "aiSummary": "创新工场董事长李开复：AI领域的危险绝对来自美国的闭源模型，我们无法看到其内部逻辑 腾讯新闻",
+    "topics": [
+      "venture",
+      "people"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/fencer-intel": {
+    "_title": "Fencer Intel",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/launchbar-6": {
+    "_title": "Little Snitch 7",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/mmuzammilansari/AI-Agent-Tester": {
+    "_title": "mmuzammilansari/AI-Agent-Tester: No description",
+    "aiSummary": "Stars: 0 | Language: Python | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/rowel": {
+    "_title": "Rowel",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/growdesk": {
+    "_title": "GrowDesk",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/hivemon": {
+    "_title": "hivemon",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/agent-bridge-3": {
+    "_title": "agent-bridge",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/lockwave": {
+    "_title": "Lockwave",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/mailmanager": {
+    "_title": "MailManager",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/statsraven": {
+    "_title": "StatsRaven",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMia0FVX3lxTFBNX1Z3azZDTk9hZXdFZzEzclRkWGhMWTZrZVN6RVg3MGdoR3FRSzctS0NPZ1V3OVJWaFhTMll0amNCd0xIb2NubXU2QmMzcmVMOFFZQWVXQ2d6MFVSRE9LQllQdk5rLThsYTdN?oc=5": {
+    "_title": "【投融资动态】开物纪Pre-A轮融资，融资额1亿美元，投资方为北京市人工智能产业投资基金、北京市新材料产业投资基金等 - 财富号",
+    "aiSummary": "【投融资动态】开物纪Pre-A轮融资，融资额1亿美元，投资方为北京市人工智能产业投资基金、北京市新材料产业投资基金等 财富号",
+    "topics": [
+      "venture",
+      "policy"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwbnZ5aDYtOVAxMzh2a3lPSFlFZjJlYnpTa2lKd2xMTHl0cThIUGxJaXJYdndzOTNoM3oyMU1MWkdKWFdJWUhPX3N6Q3lNdjYtUlN6S0JR?oc=5": {
+    "_title": "猎户星空创始人傅盛滑雪摔伤后，把十年机器人技术塞进一台代步车 - QQ News",
+    "aiSummary": "猎户星空创始人傅盛滑雪摔伤后，把十年机器人技术塞进一台代步车 QQ News",
+    "topics": [
+      "venture",
+      "people"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/player-roots": {
+    "_title": "Player Roots",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1jMW16QkYxVlFwbWpZQ0FaVU5mX2xnRFFFTlY5cVFqUU56Z284UVR0QWFmRUE0akRDQkpIU28tY3FtM2N4QV9Rcm1JQWNvM201dDZqZDZR?oc=5": {
+    "_title": "傅盛坐上轮椅，带猎户星空拐弯 - QQ News",
+    "aiSummary": "傅盛坐上轮椅，带猎户星空拐弯 QQ News",
+    "topics": [
+      "venture",
+      "people"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/motionmallow": {
+    "_title": "Motionmallow",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/amnify": {
+    "_title": "Amnify",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/nekomi": {
+    "_title": "Nekomi",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/releasebase-2": {
+    "_title": "ReleaseBase",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/bothy": {
+    "_title": "Bothy",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/mina-meeting-assistant": {
+    "_title": "Mina 2.0",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/tavon-ai/run-agent": {
+    "_title": "tavon-ai/run-agent: No description",
+    "aiSummary": "Stars: 0 | Language: JavaScript | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/context-link": {
+    "_title": "Context Link",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/vevos-ai": {
+    "_title": "Vevos",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/haiva": {
+    "_title": "Haiva Companion",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/cloudswap": {
+    "_title": "CloudSwap",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/sphere-7": {
+    "_title": "Sphere",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/switch-for-claude": {
+    "_title": "Switch for Claude",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/kitvas": {
+    "_title": "kitvas",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/blutui": {
+    "_title": "Blutui",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/fluidcut": {
+    "_title": "FluidCut",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/slatebox": {
+    "_title": "Slatebox",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/citable": {
+    "_title": "Citable",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://www.producthunt.com/products/whalesync": {
+    "_title": "Whalesync Workflows",
+    "aiSummary": "Discussion | Link",
+    "topics": [
+      "opc",
+      "ai-agent"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiugFBVV95cUxQM1RpcWNTN1BhbnNIWU1lLUVDaFFSZ0YxcWVUMFJZYm9aeXJkTW8yQnZTeV8wZnNHZjgxSi1XU3N0b240aUJGOWpoOEo5UWdIbWdIeEloNHl1X1Z4VWZIUm05Mk1tZ3Y5RFM5MGEtVEZWQU5CYlowVkRjNHIzNXFCY0xYNDVRcnFDdEUxRnZUeG1mazROazFUQ1VOQmZkelpKazdlOURjUVVtQ0dqeVBKWHpVXzcwREhxTlE?oc=5": {
+    "_title": "Salesforce Introduces Enterprise AI Harness with 6 Core Capabilities - HPCwire",
+    "aiSummary": "Salesforce Introduces Enterprise AI Harness with 6 Core Capabilities HPCwire",
+    "topics": [
+      "ai-agent",
+      "embedding"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/hphucnp/basic-ai-agent": {
+    "_title": "hphucnp/basic-ai-agent: No description",
+    "aiSummary": "Stars: 0 | Language: Python | Topics: ",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMiREFVX3lxTE9ONHRKMUlCdHd3OXNnYUlramZ1N250ckVhRGp3OE1IZ3pwYnU0c3dCdlA3cVZIMER2cFFWTy1HRTZ5ZDU5?oc=5": {
+    "_title": "王煜全：下一批世界级巨头，至少一半来自中国 ｜WAVE2026 - 霞光社",
+    "aiSummary": "王煜全：下一批世界级巨头，至少一半来自中国 ｜WAVE2026 霞光社",
+    "topics": [
+      "venture",
+      "people"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://github.com/Dark-Frost009/ai-data-analyst-agent": {
+    "_title": "Dark-Frost009/ai-data-analyst-agent: AI data analyst using Streamlit, Groq, DuckDB, and secure SQL validation. Upload CSV files and ask questions in plain English.",
+    "aiSummary": "Stars: 1 | Language: Python | Topics: ai-agents, ai-data-analyst, data-analytics",
+    "topics": [
+      "ai-agent",
+      "open-source"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.55
+  },
+  "https://news.google.com/rss/articles/CBMieEFVX3lxTFBRYms2MVV1dGdxMmNpV2dGa3lQZXlPSXVFV055WURTUjVJeXlUR3hIdEp1VktsQklpRjZWeFpBYUtjVkUyUFdwRDhkVVVXZzdJTDdFMWp5WGJIeElpMGEwaFo0cy1UNFE1T1lmazhtTVZ5RTBlOHFUSw?oc=5": {
+    "_title": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models - Axios",
+    "aiSummary": "Exclusive: Google allows Gemini enterprise agent to tap OpenAI, Anthropic models",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://blog.cloudflare.com/freedom-on-the-net/": {
+    "_title": "Why Cloudflare supports Freedom House's Freedom on the Net",
+    "aiSummary": "Global Internet freedom has declined for 16 consecutive years, and funding cuts ",
+    "topics": [
+      "fde",
+      "edge"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxQa0lFZlBrRURWYnBGMFY4eHRneW1DM1hDX1pfSWg3UjVabWN2bzhLY0VkN01keEZWb1VjdnZBVi0xeXo2X0ZTU2tXMkFRQnBwX1FXbkZrc21VVjJGQUlfX2VTTFBLbUo1aWJMX2ctMTVMS09ReVBSRGVZYVRITWdjRkVtZFBtWHhYWGFXTFg5QWl3QkppeXEw?oc=5": {
+    "_title": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents - The Information",
+    "aiSummary": "Amazon Diverges From OpenAI, Anthropic on Taming Rogue Agents The Information",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://blog.cloudflare.com/consent-aware-rum-zaraz/": {
+    "_title": "Bringing consent-aware real user monitoring to Cloudflare Zaraz",
+    "aiSummary": "Cloudflare RUM now integrates with our tag manager Zaraz, letting you collect pe",
+    "topics": [
+      "fde",
+      "edge"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMimwFBVV95cUxNNjNkaGxaMWJydmdKVlNKTEFYcWdmTHZnMzhnamhacENNeEZXSm1lRXpTeXBiSlFkNS0yWUdFOERvSTNTNDhTTkNwM1ZNNkgzaktYOVZ2OWxCQWtQYVV4X002U3lReVZnQm5lcGtfNzh4T2x5bWFERjE3NTNoMEdGMzdGbXlmYl9zNURWNFcxeUtIUHdfaFcwdDdpRQ?oc=5": {
+    "_title": "AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga - Fair Observer",
+    "aiSummary": "AI Drama — Anthropic IPO and Jensen Huang’s NVIDIA Saga Fair Observer",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9oRGlzRndJdGdzZDI4d3l3eC1YZGJ1YlpybHhzU3NDaTBSakIzelJ2TU94djlSMGxIa1lGS1RoT3paVXhLODNRdXk5Umc2Qmw5b3NsTy1OWGk3TTA?oc=5": {
+    "_title": "Anthropic tries to block Claude AI from being used to crack security systems - BBC",
+    "aiSummary": "Anthropic tries to block Claude AI from being used to crack security systems BBC",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSUppZ0NtcFl6MmphSk5HY1ppN2x0YnhyZ3c5VUVYN0xJTWI1NDBYMHkwSi1aQnozUHR4WTE3YVpCUjV0SzlmQnRKVGkxZ1h4QXdiSGF4Q0FxRXdtUGF6aEJ2OXdOVU51OFlOQzk2dmZic3V3ek9Lel9fYjZaTnNqRkJoRlc2SlFlM3hRbzl3WnFvRkJHSEUwYjl2Mlk0d3FkeDRwMmdTSEplUUFkaGNaN2NETWpGdEtoMkVtWVFzUQ?oc=5": {
+    "_title": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's What Crypto Investors Need to Know. - Nasdaq",
+    "aiSummary": "Anthropic's Claude Is Close to Making a Major Cryptography Breakthrough. Here's ",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMitAFBVV95cUxOWnFvLVAwa3hJY3daSDY3a2tpQ0NoMDdfX1ZUUXQ0QXNzSDl2dlpveHhtTEVzOFRaRzBSenVrb1llelZfMktYWXBvcWZaY2Z6RDVfbkQ2N29MTm1ONkxMZVFybmxvNjZWczJ1Slk5MEtUbnMtd2RKYWFiU1d1UWRteE5DbFJSbWhCQTNFNlNWUkdlREJDY0lBc1BUR29CbjRRV25md0RDcjZWbV9nSGpOLXNYODU?oc=5": {
+    "_title": "Why Anthropic Limited Claude Cryptography for AI Safety - AI Magazine",
+    "aiSummary": "Why Anthropic Limited Claude Cryptography for AI Safety AI Magazine",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNVkF2UEJfOXlNQmxxVXJQZXIxYXhvYWJPaWU4QjZWX3BiQ0trWGR4cEZKTTE4Zm41WGRoTnRGaEdERmJlTk8tV252RHotMlg1S1hjTkhSNG9nVnpVUHEwMldHTGZydnVZNlg4UGc5dlFtdXJTUzAtZE9ZeEJCQVQ0OGppaEhEVUZxTWhHSEpjMUNhUUZ4azk4V21Kc3dpSjRKbERLb3lhQXNuM2dodVo3MkFuaEp3Qmt0VVdxdWZGaEdtU042VklidGQ1NVRVUng3?oc=5": {
+    "_title": "AI Cryptography Breakthrough: Anthropic Restricts Claude as Chrome and Edge Prepare for Security Shift - Brave New Coin",
+    "aiSummary": "AI Cryptography Breakthrough: Anthropic Restricts Claude as Chrome and Edge Prep",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMmdweE5icHZ2eEZNcEt4bVJUYWdCWjQtRUJXWDdkZHRaa2Q2Qmc5U0hkYnFiSzRxdTZ5TFk4R2pIVTRtSlRya1dEQU0taFhGd1FfRG44TjlsYmhxR1k2bm1mMlROaWluS3VMcVh4OVVtekhQUk1mbmYyeTdRQ0dQVVc3RHVuZEV2WHhNSDJ5ZWxlYXczMWlpeC1sWVZCc1A1Nk1hTQ?oc=5": {
+    "_title": "Anthropic bans models from being used to break cryptography - Semafor",
+    "aiSummary": "Anthropic bans models from being used to break cryptography Semafor",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRE5LTHQxdzQyckZvYllGaktOZ2ZjdGNMR00zcXJxenl2VURKTVlSMEg1TnJFdTNUSXF6bFBVZFFuc3RmRjJYaFlrbXZjdXUzX3EwQkJla3Z3NTdNUk82WFZ1Qm9xVXdFWF8xVk1QSmJuTDREOUNFbkZfbU9nNkIxQkd0LVZ0M2txdEkyeVVFOEN5SDZHdlBF?oc=5": {
+    "_title": "Anthropic tests giving Claude agents their own credentials - Help Net Security",
+    "aiSummary": "Anthropic tests giving Claude agents their own credentials Help Net Security",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiowFBVV95cUxPb2NyUHRVSlhVTlBxMXlpOVJYZC1XT2hmekYzVmRaRUtwOW9IYmFNdWdQbUxPYnpld2NWakRZMkxvZk5FaDZFdWsyQW4tcnp5d3BBRVFNWnU0WUpwVVV5RVdEeXhrNF83ZmgySF92bTNxOG1YUnRQYW5HV1NSM3NhUU5EdmpNbm50OV91a3VPeFQzMHJuLVhHWDVJV3RseXlXR1dV?oc=5": {
+    "_title": "Anthropic Bans Using Claude to Develop New Code-Breaking Methods - Technology Org",
+    "aiSummary": "Anthropic Bans Using Claude to Develop New Code-Breaking Methods Technology Org",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xRGZVOGhERmN0c3NEWUR2cVBDZmx0bmYxMDZjcXNrcGdsTnF6MjROMmRwajE1Mml1Tjg3QWRkTm5LWjVNQzFiZVFvV1R3LVh6M3J2QVBRNnRHNV9MZXBEV2d3RUVHQ3ptSVB6bGxCdHVnU2ZoYkNTWDEwUnM?oc=5": {
+    "_title": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage - Axios",
+    "aiSummary": "Exclusive: Anthropic, Lightspeed back startup to tackle AI usage Axios",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMifkFVX3lxTE00T3NmSHpsdzdIQzRzQWF5eml0bDAtdU1ETzI2YWluM0thcWE2QWFyUE01cmZablJLQkR0cE5BRmJ1SkFVSjRuMDlsVnhIQXVMZ0gxbkJqOXVpeHZtZno5R2hoZWFGRVJuRnFhRkN2XzMtczZNMXhSU0VtYl80UQ?oc=5": {
+    "_title": "Using Claude to find a new dwarf planet candidate in public telescope data - Anthropic",
+    "aiSummary": "Using Claude to find a new dwarf planet candidate in public telescope data Anthr",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMisAFBVV95cUxPajNBR3lDNFpGZnk1dENMNm1Dc3pVZTdyUWZvU2RlLTJEOHAxeXRZWDZyekVibjAxTWttSUdKUjRqYUtQaGxib2pIXy1USzFXMWlPRkMyX21NYlkyMG55LWN6T0hUYU41VXhjWFVqUWtHOEk1Q2V2aTJ3VlYxY3pnM05UQjVmamR0d0Q0ckZfV3VJandWdFMwM2dNSUxaQ3lQb1ZITkl1X19xTkJ5aS0xYw?oc=5": {
+    "_title": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption - Euronews.com",
+    "aiSummary": "Cybersecurity concerns: Anthropic bans the use of Claude to break encryption Eur",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUnJiT2p5dlM3cGxvQ3R3S0ZSZTN6dzk4WmJxQkYtT0pQZ0o1NXdCbjhEWml1Ym5FWWMzMUQ1Q0kyZ25NbmVaQTRyYVVud0xoTTlKdlBPZFNOZXBMY1E0Z2JXM0d4ZlAyOE12YmMxYVhEck1rMjJDUFdfbGZZZ3d6R3c3X29SMVhNYm5GSHl5WUJoVmRQN2phY3U3MnA5Y2IxMHc?oc=5": {
+    "_title": "Claude helped find dwarf planet candidate, Anthropic says - Reuters",
+    "aiSummary": "Claude helped find dwarf planet candidate, Anthropic says Reuters",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZmYzZGcxbExTMEhacGhWQkZXOFZ5dW85MXJZQXFmSjExNU5XcUxRR2JzTHA2VWhVLWUwd0Vwb3VNU1IwWS1YbTBBb2xDcGdxODZnQ19wWUZiUFhpVy0tTDljWTNWckZJY1pUaFBZNXBhd21sUWxwTWthTUVQYTRIQ0h2OUhkQ2hDUm9zd1RYOF85eHliWGh2LXRqZkc?oc=5": {
+    "_title": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027 - Nasdaq",
+    "aiSummary": "AI Token Use Skyrocketed This Year. Here's What It Means for Anthropic in 2027 N",
+    "topics": [
+      "ai-agent",
+      "safety"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11765": {
+    "_title": "Agent-Driven RTL Optimization Under Constrained Interaction: An Evidence-Audited Study of Candidate Evaluation and Physical-Design Outcomes",
+    "aiSummary": "arXiv:2612.11765v1 Announce Type: new Abstract: We report an exploratory study o",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11759": {
+    "_title": "Trustworthy LLMs for Healthcare: Benchmarking Clinical Safety, Empathy, and Sycophancy",
+    "aiSummary": "arXiv:2612.11759v1 Announce Type: new Abstract: Deploying Large Language Models ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11766": {
+    "_title": "Graph-Grounded Multimodal Agent for Trustworthy Power-Line Operations and Maintenance",
+    "aiSummary": "arXiv:2612.11766v1 Announce Type: new Abstract: Trustworthy operations and maint",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11771": {
+    "_title": "Decomposing Where IC3 Gets Stuck with LLM Agents for Hardware Model Checking",
+    "aiSummary": "arXiv:2612.11771v1 Announce Type: new Abstract: IC3 often gets stuck at one fram",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11820": {
+    "_title": "Learning When to Release, Revise, or Escalate Language Model Decisions with CRDO-AC Architecture",
+    "aiSummary": "arXiv:2612.11820v1 Announce Type: new Abstract: When a large language model prop",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11826": {
+    "_title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "aiSummary": "arXiv:2612.11826v1 Announce Type: new Abstract: Autoregressive LLMs and Chain-of",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11856": {
+    "_title": "Constitutional Multi-Order Recursive Self-Improvement: Anytime-Valid Statistical Gating and Sandboxed Meta-Optimization",
+    "aiSummary": "arXiv:2612.11856v1 Announce Type: new Abstract: Self-improving agent architectur",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11933": {
+    "_title": "NeuralOS: Exact Removal of Weight Programs by Deterministic Replay",
+    "aiSummary": "arXiv:2612.11933v1 Announce Type: new Abstract: Weight-space programming instill",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11870": {
+    "_title": "Can Large Language Models Pilot UAVs? A Capability-Boundary Study",
+    "aiSummary": "arXiv:2612.11870v1 Announce Type: new Abstract: Generalist language models are i",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11929": {
+    "_title": "Sparse Graph Signal Reconstruction and Interpretable Spectral Clustering via Generalized L1 Tikhonov Regularization on Complex Networks",
+    "aiSummary": "arXiv:2612.11929v1 Announce Type: new Abstract: Modern Water Distribution Networ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11961": {
+    "_title": "Debugging Tools for Reward Misalignment",
+    "aiSummary": "arXiv:2612.11961v1 Announce Type: new Abstract: Training a reinforcement learnin",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11965": {
+    "_title": "Mortgage-Bench: A Benchmark for End-to-End Mortgage Loan Processing Agents",
+    "aiSummary": "arXiv:2612.11965v1 Announce Type: new Abstract: Mortgage processing agents must ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11970": {
+    "_title": "One Touch, Two Futures: Counterfactual Evaluation and Calibration for Contact World Models",
+    "aiSummary": "arXiv:2612.11970v1 Announce Type: new Abstract: A contact world model can predic",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11983": {
+    "_title": "Do Internal Representations Reveal Hallucinations? Predictive, Geometric, and Intervention Evidence Across LLMs",
+    "aiSummary": "arXiv:2612.11983v1 Announce Type: new Abstract: Large language models (LLMs) can",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.11986": {
+    "_title": "AI Construct Lexis: A Network of Constructs and Measurement Instruments Used in AI Evaluation",
+    "aiSummary": "arXiv:2612.11986v1 Announce Type: new Abstract: Thousands of benchmarks are used",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12003": {
+    "_title": "Laminar: Querying Biology at Any Scale with Tissue Embedding Fields",
+    "aiSummary": "arXiv:2612.12003v1 Announce Type: new Abstract: Biology is organized at nested s",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12011": {
+    "_title": "Hierarchical Capability Diagnosis: Threshold-Free Diagnosis of Multimodal LLMs from a Single Image",
+    "aiSummary": "arXiv:2612.12011v1 Announce Type: new Abstract: We propose Hierarchical Capabili",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12016": {
+    "_title": "Acting on an Observational Log: Offline Reinforcement Learning Agents Cannot Identify What Their Actions Cause from the Log Alone",
+    "aiSummary": "arXiv:2612.12016v1 Announce Type: new Abstract: When an agent acts, we normally ",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12036": {
+    "_title": "From Chatbots to Traffic Controllers: The Evolution of Large Language Models in Transportation Systems Management and Operations",
+    "aiSummary": "arXiv:2612.12036v1 Announce Type: new Abstract: Large language models are enteri",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12051": {
+    "_title": "HybridSR: Efficiently Guiding Search-based Symbolic Regression",
+    "aiSummary": "arXiv:2612.12051v1 Announce Type: new Abstract: Symbolic regression aims to disc",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12055": {
+    "_title": "Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models",
+    "aiSummary": "arXiv:2612.12055v1 Announce Type: new Abstract: Autoencoders that compress astro",
+    "topics": [
+      "ai-agent",
+      "research"
+    ],
+    "sentiment": "neutral",
+    "heat": 0.7
+  },
+  "https://arxiv.org/abs/2612.12067": {
+    "_title": "DeciderGraph: Efficient Execution of Multi-step Agentic Tasks with Decision Models and Procedural Graphs",
+    "aiSummary": "arXiv:2612.12067v1 Announce Type: new Abstract: Many enterprise workflows apply ",
     "topics": [
       "ai-agent",
       "research"
